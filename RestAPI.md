@@ -11,10 +11,10 @@ where `<domain-id> = 1` for example.
 where `<domain-id> = 1` for example. Body must have the following format:
 
     {
-        'location': <location-id>,
+        'location': <location-id> @integer,
         'items': [
             {
-                'pk': <primary-key>,
+                'pk': <primary-key> @integer,
                 'count': @integer,
             },
             ...
