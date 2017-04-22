@@ -15,6 +15,7 @@ class FoodItem {
   + category
   + ageRestricted
   + tags
+  + img
 }
 
 
