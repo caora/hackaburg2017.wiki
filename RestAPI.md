@@ -6,6 +6,14 @@ Response is
 
     {'token': @integer}
 
+# Validate an API token
+
+**GET:** `http://127.0.0.1:8000/orderings/domains/1/locations/1/token/validate`
+
+Data is
+
+    {'token': @integer}
+
 # Get menu items of a domain
 
 **GET**: `http://172.16.118.27:8000/orderings/domains/<domain-id>/locations/<location-id>`
