@@ -71,7 +71,7 @@ where `<domain-id> = 1, <location-id> = 1` for example.
 
 where `<domain-id> = 1, <location-id> = 1` for example. Body must have the following format:
 
-    {domain
+    {
         'items': [
             {
                 'pk': <primary-key> @integer,
