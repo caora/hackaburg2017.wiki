@@ -9,7 +9,7 @@ Response is
 
 # Validate an API token
 
-**POST:** `http://127.0.0.1:8000/orderings/domains/<domain-id>/locations/<location-id>/token/validate`
+**POST:** `http://172.16.118.27:8000/orderings/domains/<domain-id>/locations/<location-id>/token/validate`
 
 Data is
 
@@ -92,7 +92,7 @@ where `<domain-id> = 1, <location-id> = 1` for example. Body must have the follo
 
 # Update an order
 
-**PUT**: `http://127.0.0.1:8000/orderings/domains/<domain-id>/orders/<order-id>/update`
+**PUT**: `http://172.16.118.27:8000/orderings/domains/<domain-id>/orders/<order-id>/update`
 
 Body must have format:
 
@@ -102,4 +102,4 @@ where `<status-id>` is one of `{'Todo', 'Doing', 'Done'}`.
 
 # Poll orders
 
-**GET**: `http://127.0.0.1:8000/orderings/domains/<domain-id>/orders/poll`
+**GET**: `http://172.16.118.27:8000/orderings/domains/<domain-id>/orders/poll`
