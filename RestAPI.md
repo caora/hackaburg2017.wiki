@@ -100,6 +100,10 @@ Body must have format:
 
 where `<status-id>` is one of `{'Todo', 'Doing', 'Done'}`.
 
+# Delete an order
+
+**DELETE**: `http://172.16.118.27:8000/orderings/domains/<domain-id>/orders/<order-id>/delete`
+
 # Poll orders
 
 **GET**: `http://172.16.118.27:8000/orderings/domains/<domain-id>/orders/poll`
