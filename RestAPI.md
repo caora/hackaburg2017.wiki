@@ -103,3 +103,25 @@ where `<status-id>` is one of `{'Todo', 'Doing', 'Done'}`.
 # Poll orders
 
 **GET**: `http://172.16.118.27:8000/orderings/domains/<domain-id>/orders/poll`
+
+
+# Poll orders grouped in categories
+
+**GET**: `http://172.16.118.27:8000/orderings/domains/<domain-id>/orders/pollcat`
+
+Result is:
+
+    {
+        "Todo": {
+            <location-id>: [
+                {
+                    "pk": <item-order-id>,
+                    "item": <serialized-item>,
+                    "order": <serialized-order>,
+                },
+                ...
+            ],
+            ...
+        "Doing": ...,
+        ...
+    }
