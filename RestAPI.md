@@ -8,7 +8,7 @@ Response is
 
 # Validate an API token
 
-**GET:** `http://127.0.0.1:8000/orderings/domains/1/locations/1/token/validate`
+**GET:** `http://127.0.0.1:8000/orderings/domains/<domain-id>/locations/<location-id>/token/validate`
 
 Data is
 
