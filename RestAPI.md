@@ -1,5 +1,6 @@
 # Request API token
 
+**Permissions:** isAuthenticated,
 **GET:** `http://172.16.118.27:8000/orderings/domains/<domain-id>/locations/<location-id>/token`
 
 Response is
