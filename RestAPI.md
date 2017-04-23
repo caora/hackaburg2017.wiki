@@ -1,6 +1,6 @@
 # Request API token
 
-`domains/<domain-id>/locations/<location-id>/token`
+**get:** `http://172.16.118.27:8000/orderings/domains/<domain-id>/locations/<location-id>/token`
 
 Response is
 
